@@ -1,10 +1,10 @@
 # mab estudi d'arquitectura
 
-> Servei a Rambla d'Arnau de Vilanova, 8, Vilanova i la Geltrú. mab estudi d'arquitectura, amb atenció directa i telèfon de contacte.
+> Servei a Rambla d'Arnau de Vilanova, 8, , Vilanova i la Geltrú. mab estudi d'arquitectura, amb atenció directa i telèfon de contacte.
 
 Servei · Vilanova i la Geltrú.
 
-mab estudi d'arquitectura és servei a Rambla d'Arnau de Vilanova, 8, a Vilanova i la Geltrú.
+mab estudi d'arquitectura és servei a Rambla d'Arnau de Vilanova, 8, , a Vilanova i la Geltrú.
 El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.
 
 ## Què s'hi fa
@@ -47,11 +47,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://mabestudidarquitectura.vilanovailageltru.info/) — default
-- [Español](https://mabestudidarquitectura.vilanovailageltru.info/es/)
-- [English](https://mabestudidarquitectura.vilanovailageltru.info/en/)
+- [Català](https://mab-estudi-d-arquitectura.vilanovailageltru.info/) — default
+- [Español](https://mab-estudi-d-arquitectura.vilanovailageltru.info/es/)
+- [English](https://mab-estudi-d-arquitectura.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://mabestudidarquitectura.vilanovailageltru.info
-- Sitemap: https://mabestudidarquitectura.vilanovailageltru.info/sitemap.xml
+- Home: https://mab-estudi-d-arquitectura.vilanovailageltru.info
+- Sitemap: https://mab-estudi-d-arquitectura.vilanovailageltru.info/sitemap.xml

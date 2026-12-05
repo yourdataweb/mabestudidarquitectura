@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mabestudidarquitectura.vilanovailageltru.info/sitemap.xml
+Sitemap: https://mab-estudi-d-arquitectura.vilanovailageltru.info/sitemap.xml
